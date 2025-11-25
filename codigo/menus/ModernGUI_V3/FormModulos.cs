@@ -36,8 +36,8 @@ namespace Interfac_V3
 
         private void btnSeguridad_Click(object sender, EventArgs e)
         {
-            //FormPrincipal forma = new FormPrincipal();
-            //forma.Show();
+            LoginSeguridad mdiseguridad = new LoginSeguridad();
+            mdiseguridad.Show();
         }
 
         private void btnSalir_Click(object sender, EventArgs e)
@@ -57,8 +57,8 @@ namespace Interfac_V3
 
         private void btnPropio_Click(object sender, EventArgs e)
         {
-            //FormPrincipal forma = new FormPrincipal();
-            //forma.Show();
+            LoginHoteleria mdihoteleria = new LoginHoteleria();
+            mdihoteleria.Show();
         }
     }
 }
